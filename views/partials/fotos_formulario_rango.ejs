@@ -1,0 +1,21 @@
+<div class="card p-4 shadow-sm mb-5 search-card">
+    <h5 class="mb-3">Buscar por calificación</h5>
+
+    <form action="/photos/search-range/results" method="GET" class="row g-3">
+        <div class="col-md-6">
+            <label class="form-label fw-semibold">Calificación mínima</label>
+            <input type="number" step="0.1" min="0" max="10" class="form-control" name="lower" required>
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label fw-semibold">Calificación máxima</label>
+            <input type="number" step="0.1" min="0" max="10" class="form-control" name="higher" required>
+        </div>
+
+        <div class="col-12 mt-2">
+            <button type="submit" class="btn btn-primary ">
+                <i class="bi bi-funnel"></i> Buscar
+            </button>
+        </div>
+    </form>
+</div>
